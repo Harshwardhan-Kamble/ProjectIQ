@@ -129,7 +129,3 @@ Please open an issue or submit a pull request with suggestions or improvements.
 
 > Built with ❤️ by [Harshwardhan Kamble](https://github.com/Harshwardhan-Kamble)
 ```
-
----
-
-You can now copy and paste this directly into your `README.md` file on GitHub. Let me know if you'd like to add a **live demo**, **deployment steps**, or **screenshots/GIFs** next.
